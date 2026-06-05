@@ -1,3 +1,5 @@
+import { Institute } from "./Institute";
+
 export interface Course {
   id: number;
   courseName: string;
@@ -9,4 +11,5 @@ export interface Course {
   syllabus: string;
   placementSupport: string;
   certificateAvailable: boolean;
+  institute: Institute;
 }
